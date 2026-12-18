@@ -74,7 +74,7 @@ esp_err_t save_credentials(const char *ssid, const char *password) {
     if (ret != ESP_OK) {
         ESP_LOGE("Save Credents", "Failed to commit NVS: %s", esp_err_to_name(ret));
     } else {
-        ESP_LOGI("Save Credents", "Successfully saved wifi credentials: %s | %s", ssid, password);
+        ESP_LOGI("Save Credents", "Successfully saved wifi credentials for SSID: %s", ssid);
     }
 
     nvs_close(nvs_handle);
